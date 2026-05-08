@@ -1,0 +1,651 @@
+[
+    {
+        "team": "AJ Auxerre",
+        "alt_names": [
+            "AJ Auxerre",
+            "Auxerre",
+            "Les Ajaïstes"
+        ]
+    },
+    {
+        "team": "AS Monaco",
+        "alt_names": [
+            "AS Monaco",
+            "Monaco",
+            "Les Monégasques"
+        ]
+    },
+    {
+        "team": "Angers SCO",
+        "alt_names": [
+            "Angers SCO",
+            "Angers",
+            "Le SCO"
+        ]
+    },
+    {
+        "team": "FC Lorient",
+        "alt_names": [
+            "FC Lorient",
+            "Lorient",
+            "Les Merlus"
+        ]
+    },
+    {
+        "team": "FC Metz",
+        "alt_names": [
+            "FC Metz",
+            "Metz",
+            "Les Grenats"
+        ]
+    },
+    {
+        "team": "FC Nantes",
+        "alt_names": [
+            "FC Nantes",
+            "Nantes",
+            "Les Canaris"
+        ]
+    },
+    {
+        "team": "FC Toulouse",
+        "alt_names": [
+            "FC Toulouse",
+            "Toulouse",
+            "Les Violets"
+        ]
+    },
+    {
+        "team": "LOSC Lille",
+        "alt_names": [
+            "LOSC Lille",
+            "Lille",
+            "Les Dogues"
+        ]
+    },
+    {
+        "team": "Le Havre AC",
+        "alt_names": [
+            "Le Havre AC",
+            "Le Havre",
+            "Le Club Doyen"
+        ]
+    },
+    {
+        "team": "OGC Nice",
+        "alt_names": [
+            "OGC Nice",
+            "Nice",
+            "Les Aiglons"
+        ]
+    },
+    {
+        "team": "Olympique Lyon",
+        "alt_names": [
+            "Olympique Lyon",
+            "Lyon",
+            "Les Gones"
+        ]
+    },
+    {
+        "team": "Olympique Marseille",
+        "alt_names": [
+            "Olympique Marseille",
+            "Marseille",
+            "Les Phocéens"
+        ]
+    },
+    {
+        "team": "Paris FC",
+        "alt_names": [
+            "Paris FC",
+            "Paris",
+            "PFC"
+        ]
+    },
+    {
+        "team": "Paris Saint-Germain",
+        "alt_names": [
+            "Paris Saint-Germain",
+            "PSG",
+            "Paris"
+        ]
+    },
+    {
+        "team": "RC Lens",
+        "alt_names": [
+            "RC Lens",
+            "Lens",
+            "Les Sang et Or"
+        ]
+    },
+    {
+        "team": "RC Strasbourg Alsace",
+        "alt_names": [
+            "RC Strasbourg Alsace",
+            "Strasbourg",
+            "RCSA"
+        ]
+    },
+    {
+        "team": "Stade Brestois 29",
+        "alt_names": [
+            "Stade Brestois 29",
+            "Brest",
+            "Les Ty Zefs"
+        ]
+    },
+    {
+        "team": "Stade Rennais FC",
+        "alt_names": [
+            "Stade Rennais FC",
+            "Rennes",
+            "Les Rouges et Noirs"
+        ]
+    },
+    {
+        "team": "AFC Bournemouth",
+        "alt_names": [
+            "AFC Bournemouth",
+            "Bournemouth",
+            "The Cherries"
+        ]
+    },
+    {
+        "team": "Arsenal FC",
+        "alt_names": [
+            "Arsenal FC",
+            "Arsenal",
+            "The Gunners"
+        ]
+    },
+    {
+        "team": "Aston Villa",
+        "alt_names": [
+            "Aston Villa",
+            "Villa",
+            "The Villans"
+        ]
+    },
+    {
+        "team": "Brentford FC",
+        "alt_names": [
+            "Brentford FC",
+            "Brentford",
+            "The Bees"
+        ]
+    },
+    {
+        "team": "Brighton & Hove Albion",
+        "alt_names": [
+            "Brighton & Hove Albion",
+            "Brighton",
+            "The Seagulls"
+        ]
+    },
+    {
+        "team": "Burnley FC",
+        "alt_names": [
+            "Burnley FC",
+            "Burnley",
+            "The Clarets"
+        ]
+    },
+    {
+        "team": "Chelsea FC",
+        "alt_names": [
+            "Chelsea FC",
+            "Chelsea",
+            "The Blues"
+        ]
+    },
+    {
+        "team": "Crystal Palace",
+        "alt_names": [
+            "Crystal Palace",
+            "Palace",
+            "The Eagles"
+        ]
+    },
+    {
+        "team": "Everton FC",
+        "alt_names": [
+            "Everton FC",
+            "Everton",
+            "The Toffees"
+        ]
+    },
+    {
+        "team": "Fulham FC",
+        "alt_names": [
+            "Fulham FC",
+            "Fulham",
+            "The Cottagers"
+        ]
+    },
+    {
+        "team": "Leeds United",
+        "alt_names": [
+            "Leeds United",
+            "Leeds",
+            "The Whites"
+        ]
+    },
+    {
+        "team": "Liverpool FC",
+        "alt_names": [
+            "Liverpool FC",
+            "Liverpool",
+            "The Reds"
+        ]
+    },
+    {
+        "team": "Manchester City",
+        "alt_names": [
+            "Manchester City",
+            "Man City",
+            "City",
+            "The Citizens"
+        ]
+    },
+    {
+        "team": "Manchester United",
+        "alt_names": [
+            "Manchester United",
+            "Man United",
+            "United",
+            "The Red Devils"
+        ]
+    },
+    {
+        "team": "Newcastle United",
+        "alt_names": [
+            "Newcastle United",
+            "Newcastle",
+            "The Magpies"
+        ]
+    },
+    {
+        "team": "Nottingham Forest",
+        "alt_names": [
+            "Nottingham Forest",
+            "Forest",
+            "The Tricky Trees"
+        ]
+    },
+    {
+        "team": "Sunderland AFC",
+        "alt_names": [
+            "Sunderland AFC",
+            "Sunderland",
+            "The Black Cats"
+        ]
+    },
+    {
+        "team": "Tottenham Hotspur",
+        "alt_names": [
+            "Tottenham Hotspur",
+            "Tottenham",
+            "Spurs",
+            "The Lilywhites"
+        ]
+    },
+    {
+        "team": "West Ham United",
+        "alt_names": [
+            "West Ham United",
+            "West Ham",
+            "The Hammers"
+        ]
+    },
+    {
+        "team": "Wolverhampton Wanderers",
+        "alt_names": [
+            "Wolverhampton Wanderers",
+            "Wolves",
+            "Wolverhampton"
+        ]
+    },
+    {
+        "team": "1.FC Heidenheim 1846",
+        "alt_names": [
+            "1.FC Heidenheim 1846",
+            "Heidenheim",
+            "FCH"
+        ]
+    },
+    {
+        "team": "1.FC Köln",
+        "alt_names": [
+            "1.FC Köln",
+            "Köln",
+            "Effzeh"
+        ]
+    },
+    {
+        "team": "1.FC Union Berlin",
+        "alt_names": [
+            "1.FC Union Berlin",
+            "Union Berlin",
+            "Die Eisernen"
+        ]
+    },
+    {
+        "team": "1.FSV Mainz 05",
+        "alt_names": [
+            "1.FSV Mainz 05",
+            "Mainz",
+            "Die Nullfünfer"
+        ]
+    },
+    {
+        "team": "Bayer 04 Leverkusen",
+        "alt_names": [
+            "Bayer 04 Leverkusen",
+            "Leverkusen",
+            "Bayer",
+            "Werkself"
+        ]
+    },
+    {
+        "team": "Bayern Munich",
+        "alt_names": [
+            "Bayern Munich",
+            "Bayern",
+            "FC Bayern",
+            "Die Bayern"
+        ]
+    },
+    {
+        "team": "Borussia Dortmund",
+        "alt_names": [
+            "Borussia Dortmund",
+            "Dortmund",
+            "BVB",
+            "Die Schwarzgelben"
+        ]
+    },
+    {
+        "team": "Borussia Mönchengladbach",
+        "alt_names": [
+            "Borussia Mönchengladbach",
+            "Gladbach",
+            "BMG",
+            "Die Fohlen"
+        ]
+    },
+    {
+        "team": "Eintracht Frankfurt",
+        "alt_names": [
+            "Eintracht Frankfurt",
+            "Frankfurt",
+            "SGE",
+            "Die Adler"
+        ]
+    },
+    {
+        "team": "FC Augsburg",
+        "alt_names": [
+            "FC Augsburg",
+            "Augsburg",
+            "FCA"
+        ]
+    },
+    {
+        "team": "FC St. Pauli",
+        "alt_names": [
+            "FC St. Pauli",
+            "St. Pauli",
+            "FCSP",
+            "Die Kiezkicker"
+        ]
+    },
+    {
+        "team": "Hamburger SV",
+        "alt_names": [
+            "Hamburger SV",
+            "Hamburg",
+            "HSV",
+            "Die Rothosen"
+        ]
+    },
+    {
+        "team": "RB Leipzig",
+        "alt_names": [
+            "RB Leipzig",
+            "Leipzig",
+            "RBL",
+            "Die Roten Bullen"
+        ]
+    },
+    {
+        "team": "SC Freiburg",
+        "alt_names": [
+            "SC Freiburg",
+            "Freiburg",
+            "SCF",
+            "Die Breisgauer"
+        ]
+    },
+    {
+        "team": "SV Werder Bremen",
+        "alt_names": [
+            "SV Werder Bremen",
+            "Werder Bremen",
+            "Werder",
+            "Die Grün‑Weißen"
+        ]
+    },
+    {
+        "team": "TSG 1899 Hoffenheim",
+        "alt_names": [
+            "TSG 1899 Hoffenheim",
+            "Hoffenheim",
+            "TSG",
+            "Die Kraichgauer"
+        ]
+    },
+    {
+        "team": "VfB Stuttgart",
+        "alt_names": [
+            "VfB Stuttgart",
+            "Stuttgart",
+            "VfB",
+            "Die Roten"
+        ]
+    },
+    {
+        "team": "VfL Wolfsburg",
+        "alt_names": [
+            "VfL Wolfsburg",
+            "Wolfsburg",
+            "Die Wölfe"
+        ]
+    },
+    {
+        "team": "AC Milan",
+        "alt_names": [
+            "AC Milan",
+            "Milan",
+            "Rossoneri"
+        ]
+    },
+    {
+        "team": "ACF Fiorentina",
+        "alt_names": [
+            "ACF Fiorentina",
+            "Fiorentina",
+            "La Viola"
+        ]
+    },
+    {
+        "team": "AS Roma",
+        "alt_names": [
+            "AS Roma",
+            "Roma",
+            "Giallorossi"
+        ]
+    },
+    {
+        "team": "Atalanta BC",
+        "alt_names": [
+            "Atalanta BC",
+            "Atalanta",
+            "La Dea"
+        ]
+    },
+    {
+        "team": "Bologna FC 1909",
+        "alt_names": [
+            "Bologna FC 1909",
+            "Bologna",
+            "I Rossoblù"
+        ]
+    },
+    {
+        "team": "Cagliari Calcio",
+        "alt_names": [
+            "Cagliari Calcio",
+            "Cagliari",
+            "Rossoblù"
+        ]
+    },
+    {
+        "team": "Como 1907",
+        "alt_names": [
+            "Como 1907",
+            "Como",
+            "Biancoblù"
+        ]
+    },
+    {
+        "team": "Genoa CFC",
+        "alt_names": [
+            "Genoa CFC",
+            "Genoa",
+            "Grifone"
+        ]
+    },
+    {
+        "team": "Hellas Verona",
+        "alt_names": [
+            "Hellas Verona",
+            "Verona",
+            "Gialloblù"
+        ]
+    },
+    {
+        "team": "Inter Milan",
+        "alt_names": [
+            "Inter Milan",
+            "Inter",
+            "Nerazzurri"
+        ]
+    },
+    {
+        "team": "Juventus FC",
+        "alt_names": [
+            "Juventus FC",
+            "Juventus",
+            "Juve",
+            "Bianconeri"
+        ]
+    },
+    {
+        "team": "Parma Calcio 1913",
+        "alt_names": [
+            "Parma Calcio 1913",
+            "Parma",
+            "I Crociati"
+        ]
+    },
+    {
+        "team": "Pisa Sporting Club",
+        "alt_names": [
+            "Pisa Sporting Club",
+            "Pisa",
+            "Nerazzurri"
+        ]
+    },
+    {
+        "team": "SS Lazio",
+        "alt_names": [
+            "SS Lazio",
+            "Lazio",
+            "Biancocelesti"
+        ]
+    },
+    {
+        "team": "SSC Napoli",
+        "alt_names": [
+            "SSC Napoli",
+            "Napoli",
+            "Azzurri"
+        ]
+    },
+    {
+        "team": "Torino FC",
+        "alt_names": [
+            "Torino FC",
+            "Torino",
+            "Granata"
+        ]
+    },
+    {
+        "team": "US Cremonese",
+        "alt_names": [
+            "US Cremonese",
+            "Cremonese",
+            "Grigiorossi"
+        ]
+    },
+    {
+        "team": "US Lecce",
+        "alt_names": [
+            "US Lecce",
+            "Lecce",
+            "Giallorossi"
+        ]
+    },
+    {
+        "team": "US Sassuolo",
+        "alt_names": [
+            "US Sassuolo",
+            "Sassuolo",
+            "Neroverdi"
+        ]
+    },
+    {
+        "team": "Udinese Calcio",
+        "alt_names": [
+            "Udinese Calcio",
+            "Udinese",
+            "Bianconeri"
+        ]
+    },
+    {
+        "team": "Athletic Bilbao",
+        "alt_names": [
+            "Athletic Bilbao",
+            "Athletic",
+            "Los Leones"
+        ]
+    },
+    {
+        "team": "Atlético de Madrid",
+        "alt_names": [
+            "Atlético de Madrid",
+            "Atlético",
+            "Los Colchoneros",
+            "Atlético Madrid"
+        ]
+    },
+    {
+        "team": "CA Osasuna",
+        "alt_names": [
+            "CA Osasuna",
+            "Osasuna",
+            "Los Rojillos"
+        ]
+    }
+]
